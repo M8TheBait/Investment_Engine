@@ -1,0 +1,15 @@
+# Core data
+yfinance>=0.2.31
+pandas>=2.0
+numpy>=1.24
+
+# UI
+streamlit>=1.30
+streamlit-searchbox>=0.1.20  # Ticker autocomplete in the sidebar
+
+# Charts (Streamlit has plotly built in, but we use matplotlib for the football field)
+matplotlib>=3.7
+plotly>=5.18
+
+# Excel export (for summary reports later)
+openpyxl>=3.1
